@@ -16,7 +16,7 @@
 <br><br>   
 <img align="right" alt="Dev-Night" src="https://i.gifer.com/origin/01/017aeea6c58f27d217dfd569944ee7e7_w200.gif"> 
 <br><br>
-
+<br />
 ## 🛠 &nbsp;Tech Stack
 
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
